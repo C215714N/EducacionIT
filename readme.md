@@ -7,3 +7,12 @@ Esto es una guia para los alumnos de la capacitacion __ccna2: routing & switchin
 * [Cisco Packet Tracer](https://www.netacad.com/resources/lab-downloads?userLang=es-XL&courseLang=en-US)
 * [Wireshark](https://wireshark.org)
 * [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
+
+## Tabla de Contenidos
+
+* [Configuracion Inicial](./docs/config.md)
+* [Configuracion de Acceso Remoto](./docs/remote.md)
+
+## Topologias
+
+* [Modelo Jerarquico de Cisco](./examples/cisco-model.pkt)
