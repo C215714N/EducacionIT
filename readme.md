@@ -16,3 +16,4 @@ Esto es una guia para los alumnos de la capacitacion __ccna2: routing & switchin
 ## Topologias
 
 * [Modelo Jerarquico de Cisco](./examples/cisco-model.pkt)
+* [Configuracion Inicial](./examples/initial-config.pkt)
