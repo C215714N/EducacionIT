@@ -13,8 +13,10 @@ Esto es una guia para los alumnos de la capacitacion __ccna2: routing & switchin
 * [Configuracion Inicial](./docs/config.md)
 * [Configuracion de Acceso Remoto](./docs/remote.md)
 * [Verificacion de Topologia](./docs/verif.md)
+* [Configuracion de VLANs](./docs/vlan.md)
 
 ## Topologias
 
 * [Modelo Jerarquico de Cisco](./examples/cisco-model.pkt)
 * [Configuracion Inicial](./examples/initial-config.pkt)
+* [Enrutamiento InterVLAN](./examples/vlan-routing.pkt)
