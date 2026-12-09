@@ -36,3 +36,6 @@ Esto es una guia para los alumnos de la capacitacion __seguridad en redes: arqui
     * [VLANs](./docs/vlans.md)
     * [OpenSSH](./docs/openssh.md)
     * [OpenSSL](./docs/openssl.md)
+* Filtrado de Paquetes
+    * [IP Tables](./docs/iptables.md)
+    * [Network Firewall](./docs/netshfw.md)
