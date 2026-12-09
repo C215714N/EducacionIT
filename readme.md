@@ -39,3 +39,12 @@ Esto es una guia para los alumnos de la capacitacion __seguridad en redes: arqui
 * Filtrado de Paquetes
     * [IP Tables](./docs/iptables.md)
     * [Network Firewall](./docs/netshfw.md)
+
+## Contenido Adicional
+* IP Tables
+    * [Configuracion Simple](./examples/ipables.sh)
+    * [Configuracion Avanzada](./examples/iptables-advanced.sh)
+
+## Enlaces Externos
+* [CrackStation](https://crackstation.net)
+* [Have I Been Pwned](https://haveibeenpwned.com)
