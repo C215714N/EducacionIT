@@ -17,6 +17,7 @@ Esto es una guia para los alumnos de la capacitacion __ccna2: routing & switchin
 * [Identificacion de Dispositivos](./docs/cdp.md)
 * [Servidor de VLANs](./docs/vtp.md)
 * [Protocolo Spanning-Tree](./docs/stp.md)
+* [Configuracion EtherChannel](./docs/etherchannel.md)
 
 ## Topologias
 
