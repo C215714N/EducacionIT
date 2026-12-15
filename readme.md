@@ -14,6 +14,7 @@ Esto es una guia para los alumnos de la capacitacion __ccna2: routing & switchin
 * [Configuracion de Acceso Remoto](./docs/remote.md)
 * [Verificacion de Topologia](./docs/verif.md)
 * [Configuracion de VLANs](./docs/vlan.md)
+* [Identificacion de Dispositivos](./docs/cdp.md)
 * [Servidor de VLANs](./docs/vtp.md)
 * [Protocolo Spanning-Tree](./docs/stp.md)
 
