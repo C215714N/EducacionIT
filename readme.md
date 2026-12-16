@@ -39,6 +39,10 @@ Esto es una guia para los alumnos de la capacitacion __seguridad en redes: arqui
 * Filtrado de Paquetes
     * [IP Tables](./docs/iptables.md)
     * [Network Firewall](./docs/netshfw.md)
+* Red Privada Virtual
+    * [Diffie-Hellman](./docs/diffie-hellman.md)
+    * [Site to Site](./docs/vpn-s2s.md)
+    * [WireGuard](./docs/wireguard.md)
 
 ## Contenido Adicional
 * IP Tables
