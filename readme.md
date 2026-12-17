@@ -25,3 +25,7 @@ Esto es una guia para los alumnos de la capacitacion __ccna2: routing & switchin
 * [Configuracion Inicial](./examples/initial-config.pkt)
 * [Enrutamiento InterVLAN](./examples/vlan-routing.pkt)
 * [Protocolo Troncal de VLAN](./examples/vtp.pkt)
+* [Protocolo de Arbol de Expansion](./examples/stp.pkt)
+* [Configuracion Rapid-PVST](./examples/rapid-pvst.pkt)
+* [Configuracion Etherchannel](./examples/etherchannel.pkt)
+* [Implementacion Etherchannel](./examples/port-channel.pkt)
