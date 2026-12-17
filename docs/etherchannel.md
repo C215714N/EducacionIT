@@ -22,7 +22,7 @@ Tambien podemos aplicar un modo de _configuracion de switchport_ directamnete a 
 
 ```sh
 interface range GigabitEthernet 1/0/1-4
-channel-group 1 mode pagp
+channel-group 1 mode on
 !
 interface port-channel 1
 description TRUNK ETHERCHANNEL
