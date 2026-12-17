@@ -18,6 +18,7 @@ Esto es una guia para los alumnos de la capacitacion __ccna2: routing & switchin
 * [Servidor de VLANs](./docs/vtp.md)
 * [Protocolo Spanning-Tree](./docs/stp.md)
 * [Configuracion EtherChannel](./docs/etherchannel.md)
+* [Protocolo de Enrutamiento redundante](./docs/hsrp.md)
 
 ## Topologias
 
@@ -29,3 +30,4 @@ Esto es una guia para los alumnos de la capacitacion __ccna2: routing & switchin
 * [Configuracion Rapid-PVST](./examples/rapid-pvst.pkt)
 * [Configuracion Etherchannel](./examples/etherchannel.pkt)
 * [Implementacion Etherchannel](./examples/port-channel.pkt)
+* [Enrutamiento con HSRP](./examples/hsrp.pkt)
