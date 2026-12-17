@@ -25,3 +25,4 @@ Esto una guia para los alumnos de la capacitacion __CCNA2 Routing & Switching__ 
 * [Enrutamiento Estatico](./docs/routing.md)
 * [Seguridad de Puertos](./docs/port-security.md)
 * [Inspección ARP Dinamica](./docs/arp-inspection.md)
+* [Proteccion de BPDU](./docs/bpduguard.md)
