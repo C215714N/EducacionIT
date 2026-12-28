@@ -2,3 +2,10 @@
 
 Esto es una guia para los alumnos de la capacitacion __seguridad en redes: arquitectura y defensa__ que cursan los dias _lunes y miercoles de 08hs a 10hs_ y donde podran acceder al material implementado durante las clases, ademas de poder descargar el mismo.
 
+## Herramientas
+
+* [Oracle VirtualBox](https://virtualbox.org)
+* Sistemas Operativos
+    * [Debian](https://debian.org)
+    * [RedHat](https://redhat.com)
+    * [kali](https://kali.org)
