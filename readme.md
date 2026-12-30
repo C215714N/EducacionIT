@@ -19,3 +19,7 @@ Esto es una guia para los alumnos de la capacitacion __seguridad en redes: arqui
     * [Particionado](./docs/fdisk.md)
     * [Estructura de Arbol](./docs/fs.md)
     * [Unidades de Almacenamiento](./docs/diskpart.md)
+* Configuracion y Acceso
+	* [Usuarios y Grupos](./docs/users.md)
+	* [Mascara de Usuario](./docs/umask.md)
+	* [Configuracion de Servicios](./docs/config.md)
